@@ -1,0 +1,17 @@
+{
+  "name": "claimpilot-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/main.ts",
+    "dev": "node --watch --env-file-if-exists=.env server/main.ts",
+    "test": "node --test --test-concurrency=1 test/*.test.ts",
+    "backup": "node scripts/backup.ts",
+    "setup:trueforge": "node --env-file-if-exists=.env integration/setup-trueforge.ts",
+    "demo:agent": "node integration/run-agent.ts"
+  }
+}

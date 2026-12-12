@@ -1,0 +1,31 @@
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime state, downloads and generated output
+data/
+node_modules/
+coverage/
+*.log
+*.sqlite*
+*.db
+output/
+outputs/
+integration/vendor/
+integration/runtime/
+integration/pdf-reader/
+integration/video-tools/
+
+# Local design/agent tooling and submission documents
+.agents/
+.interface-design/
+docs/submission/
+*.ppt
+*.pptx
+*AgentCard*
+*agent-card*
+*.zip
+*.b64

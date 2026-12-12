@@ -1,0 +1,16 @@
+services:
+  claimpilot:
+    build: .
+    ports:
+      - "127.0.0.1:4310:4310"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOST: 0.0.0.0
+      ALLOW_CONTAINER_BIND: "true"
+    volumes:
+      - claimpilot-data:/app/data
+    restart: unless-stopped
+volumes:
+  claimpilot-data:
