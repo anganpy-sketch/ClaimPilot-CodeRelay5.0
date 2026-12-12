@@ -13,6 +13,7 @@ All included people, receipts and histories are synthetic. This prototype record
 - [Quick start](#quick-start)
 - [Get your own free-tier Gemini key](#get-your-own-free-tier-gemini-key)
 - [Connect Gemini and TrueForge](#connect-gemini-and-trueforge)
+- [Demo video](#demo-video)
 - [Demo accounts](#demo-accounts)
 - [Screenshot walkthrough](#screenshot-walkthrough)
 - [Judge walkthrough](#judge-walkthrough)
@@ -25,6 +26,12 @@ All included people, receipts and histories are synthetic. This prototype record
 - [Tests](#tests)
 - [Troubleshooting](#troubleshooting)
 - [Prototype boundaries](#prototype-boundaries)
+
+## Demo video
+
+[▶ Watch the 1:56 ClaimPilot demo](docs/videos/claimpilot-demo.mp4)
+
+The recording shows the live approval flow and final review report.
 
 ## Quick start
 
